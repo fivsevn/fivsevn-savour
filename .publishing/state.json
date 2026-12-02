@@ -1,5 +1,5 @@
 {
-  "cursor": "8a15bf6233bb410b6de04261c873d3a538b54be2",
+  "cursor": "ef3cfbcdb5567c1170c3e4e8a39de4e4a944ea82",
   "events": {
     "37fd68abaf1c47b24c861d0aa44550a5bada81b4:trigger_imgs/IMG_2999.jpeg": {
       "blob_sha": "5d97554f9e41b339eb71aab07c99b011a6293c12",
@@ -189,6 +189,16 @@
       "file_sha256": "2b11d3ed31ee2e5bca5af852984f35ed7ca826b4837ad3fb6e0b7c7942f91a1a",
       "image_path": "savour/2026/12/2026-12-02-235711-c44f40b71b0a/assets/20261202-235711-savour-361744971794-001.webp",
       "route": "page/2026/12/2026-12-02-235711-c44f40b71b0a/"
+    },
+    "7b12e0e61bce43832e57eb231be64f76f3b0b87f:trigger_imgs/IMG_3787.jpeg": {
+      "id": "2026-12-03-001354-e67fa2fcfcab",
+      "commit": "7b12e0e61bce43832e57eb231be64f76f3b0b87f",
+      "upload_path": "trigger_imgs/IMG_3787.jpeg",
+      "blob_sha": "7bb7dd098e22da934d9ea7fecf8da02b5c3aedfb",
+      "sha256": "5641ab9187adda7dbd63f9e7d30d60faabfac5c70aa1e943f3d1ba0d549a5313",
+      "file_sha256": "02fa6806babb8a6f6a396f74557153574862cc6688bff5721a4a905e16e0be41",
+      "image_path": "savour/2026/12/2026-12-03-001354-e67fa2fcfcab/assets/20261203-001354-savour-e79d0e83d01e-001.webp",
+      "route": "page/2026/12/2026-12-03-001354-e67fa2fcfcab/"
     }
   },
   "version": 1
